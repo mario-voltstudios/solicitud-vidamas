@@ -17,7 +17,7 @@ Author: Jarvis subagent 2026-03-16
 import os, sys, json, urllib.request, urllib.parse, argparse, time
 from datetime import datetime
 
-SUPABASE_URL = os.environ.get('SUPABASE_URL') or 'https://lszwokdthvgzcjdlwxzp.supabase.co'
+SUPABASE_URL = os.environ['SUPABASE_URL']
 SUPABASE_KEY = os.environ.get('SUPABASE_SERVICE_KEY') or os.environ.get('SUPABASE_KEY') or ''
 
 if not SUPABASE_KEY:

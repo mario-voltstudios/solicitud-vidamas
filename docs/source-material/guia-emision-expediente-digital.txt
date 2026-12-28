@@ -348,7 +348,7 @@ PASO 2: CORRECCIÓN DE DOCUMENTOS Y CARGA EN EXPEDIENTE DIGITAL
 
 2.4 BUSCAR LA PÓLIZA
   1. En 'Criterios de búsqueda' seleccionar: 'Número de póliza'
-  2. Ingresar el número de póliza (15 dígitos con ceros: ej. 00000716402771)
+  2. Ingresar el número de póliza (15 dígitos con ceros: ej. 00000123456789)
      ⚠️  Importante: incluir los ceros iniciales
   3. Clic en 'Buscar' (lupa)
   4. Verificar que aparezca la póliza correcta en 'Detalle de póliza'
@@ -447,8 +447,8 @@ ERRORES COMUNES Y CÓMO EVITARLOS
 
 
 ❌ ERROR 5: No incluir los ceros en el número de póliza
-   INCORRECTO: Buscar '716402771' en Expediente Digital
-   CORRECTO: Buscar '00000716402771' (15 dígitos con ceros iniciales)
+   INCORRECTO: Buscar '123456789' en Expediente Digital
+   CORRECTO: Buscar '00000123456789' (15 dígitos con ceros iniciales)
 
 
 ❌ ERROR 6: Dejar pasar más de 6 horas para el Expediente Digital
